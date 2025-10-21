@@ -1,0 +1,101 @@
+# XAMPP/PHP Project .gitignore
+
+# XAMPP specific files
+xampp/
+htdocs/
+mysql/
+apache/
+php/
+tomcat/
+
+# PHP specific
+*.log
+*.tmp
+*.temp
+error_log
+access_log
+
+# Database files
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files with sensitive data
+config/database.php
+config/config.php
+.env
+.env.local
+.env.production
+
+# Backup files
+backup_*/
+*.backup
+*.bak
+
+# Logs directory
+logs/
+log/
+
+# Cache files
+cache/
+tmp/
+temp/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+
+# Composer
+vendor/
+composer.lock
+
+# PHPMailer credentials (if stored in files)
+phpmailer/credentials.php
+phpmailer/config.php
+
+# Sensitive data files
+credentials.txt
+passwords.txt
+api_keys.txt
+
+# Large media files (optional - uncomment if needed)
+# *.mp4
+# *.avi
+# *.mov
+# *.wmv
+# *.flv
+# *.webm
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
